@@ -27,7 +27,7 @@
     "deepseek-harness",
     "routecertificate"
   ],
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.19.0"
   },

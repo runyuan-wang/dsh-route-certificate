@@ -115,4 +115,4 @@ Large-log decisions are bounded by the configured limits. Event admission and co
 
 ## License
 
-Apache-2.0. This package is not official DeepSeek software.
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)** ([LICENSE](LICENSE), `LicenseRef-MITNC-1.0`). This is a source-available license, not OSI-approved open source. Third-party materials, separately licensed components, and rights already granted under earlier versions retain their existing terms. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md). This package is not official DeepSeek software.
